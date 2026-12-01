@@ -2252,4 +2252,34 @@
     <loc>https://salary.loonaautomation.com/how-we-work.html</loc>
     <lastmod>2026-11-17</lastmod>
   </url>
+  <url>
+    <loc>https://salary.loonaautomation.com/paycheck-calculators.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://salary.loonaautomation.com/hourly-to-annual.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://salary.loonaautomation.com/salary-after-tax.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://salary.loonaautomation.com/guides/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://salary.loonaautomation.com/guides/spain-salary/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
 </urlset>
